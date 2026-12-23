@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Aspicochi</title>
+<meta name="claude:search" content="Aspicochi, un gioco in italiano con un animaletto virtuale: un aspic di gelatina che vive in un vecchio frigorifero. Si scelgono tre cocchie da cui estrarre il gel e due contorni, poi lo si nutre, lo si lucida, lo si fa dormire e giocare, e si regola il termostato perché non si sciolga. Disegni a mano, verde oliva e crema. Virtual pet game.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2b3619">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icona-192.png">
+<link rel="apple-touch-icon" href="icona-192.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Pacifico&display=swap">
+<link rel="stylesheet" href="stile.css">
+</head>
+<body>
+<main id="frigo">
+  <header>
+    <h1>Aspicochi</h1>
+    <button id="audio" class="tondo" aria-pressed="false">Suono</button>
+    <button id="libro" class="tondo">Ricettario</button>
+  </header>
+  <section id="vano" aria-label="Dentro il frigorifero">
+    <canvas id="scena" tabindex="0" role="img" aria-label="L'aspic nel frigorifero"></canvas>
+    <p id="chi"></p>
+    <p id="voce" role="status"></p>
+    <p id="punti" hidden></p>
+  </section>
+  <section id="stato" aria-label="Come sta">
+    <div id="barre"></div>
+    <label id="termo"><span>Termostato</span><input id="manopola" type="range" min="0" max="10" step="1" aria-label="Quanto raffredda il frigorifero"><output id="gradi"></output></label>
+  </section>
+  <section id="cassetto" aria-label="Il cassetto delle cocchie"><div id="cocchie"></div></section>
+  <nav>
+    <button id="gioca" class="forte">Gioca</button>
+    <button id="lucida">Lucida</button>
+    <button id="luce">Luce</button>
+    <button id="cura">Prezzemolo</button>
+  </nav>
+</main>
+<dialog id="carta"></dialog>
+<script src="cocchie.js"></script>
+<script src="cuore.js"></script>
+<script src="disegno.js"></script>
+<script src="gioco.js"></script>
+</body>
+</html>

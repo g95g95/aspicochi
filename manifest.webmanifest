@@ -1,0 +1,17 @@
+{
+  "name": "Aspicochi",
+  "short_name": "Aspicochi",
+  "description": "Un aspic da accudire nel frigorifero. Mangia cocchie.",
+  "lang": "it",
+  "id": "./",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#2b3619",
+  "theme_color": "#2b3619",
+  "categories": ["games"],
+  "icons": [
+    { "src": "icona-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
